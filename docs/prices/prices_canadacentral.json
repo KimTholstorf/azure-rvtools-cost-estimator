@@ -1,7 +1,795 @@
 {
-  "fetched_at": "2026-12-15T00:26:44.831436+00:00",
+  "fetched_at": "2026-12-21T14:11:41.259946+00:00",
   "region": "canadacentral",
   "currencies": {
+    "SEK": {
+      "vm_prices": {
+        "Standard_D64s_v5": {
+          "windows_payg": 65.176798,
+          "linux_payg": 35.044811,
+          "linux_1yr": 21.622127317351598,
+          "linux_3yr": 13.842632501902589,
+          "windows_1yr": 51.7541143173516,
+          "windows_3yr": 43.974619501902595
+        },
+        "Standard_D16s_v5": {
+          "windows_payg": 16.2942,
+          "linux_payg": 8.761203,
+          "linux_1yr": 5.406116021689498,
+          "linux_3yr": 3.4607554908675797,
+          "windows_1yr": 12.939113021689497,
+          "windows_3yr": 10.99375249086758
+        },
+        "Standard_D2s_v5": {
+          "linux_payg": 1.09515,
+          "windows_payg": 2.036775,
+          "linux_1yr": 0.6753263584474886,
+          "linux_3yr": 0.4326918017503805,
+          "windows_1yr": 1.6169513584474884,
+          "windows_3yr": 1.3743168017503804
+        },
+        "Standard_D8s_v5": {
+          "windows_payg": 8.1471,
+          "linux_payg": 4.380601,
+          "linux_1yr": 2.7024738184931505,
+          "linux_3yr": 1.7303777454337899,
+          "windows_1yr": 6.46897281849315,
+          "windows_3yr": 5.49687674543379
+        },
+        "Standard_D32s_v5": {
+          "windows_payg": 32.588399,
+          "linux_payg": 17.522406,
+          "linux_1yr": 10.811063658675799,
+          "linux_3yr": 6.921510981735159,
+          "windows_1yr": 25.8770566586758,
+          "windows_3yr": 21.987503981735163
+        },
+        "Standard_D4s_v5": {
+          "linux_payg": 2.190301,
+          "windows_payg": 4.07355,
+          "linux_1yr": 1.3518211015981734,
+          "linux_3yr": 0.8649941419330289,
+          "windows_1yr": 3.2350701015981738,
+          "windows_3yr": 2.7482431419330293
+        },
+        "Standard_D96s_v5": {
+          "windows_payg": 97.765198,
+          "linux_payg": 52.567217,
+          "linux_1yr": 32.434359360730596,
+          "linux_3yr": 20.764143483637746,
+          "windows_1yr": 77.6323403607306,
+          "windows_3yr": 65.96212448363775
+        },
+        "Standard_D48s_v5": {
+          "linux_payg": 26.283608,
+          "windows_payg": 48.882599,
+          "linux_1yr": 16.217179680365298,
+          "linux_3yr": 10.381877011035009,
+          "windows_1yr": 38.816170680365296,
+          "windows_3yr": 32.98086801103501
+        },
+        "Standard_E20s_v5": {
+          "linux_payg": 14.124369,
+          "windows_payg": 23.540615,
+          "linux_1yr": 8.714981501141551,
+          "linux_3yr": 5.579036957762557,
+          "windows_1yr": 18.131227501141552,
+          "windows_3yr": 14.995282957762555
+        },
+        "Standard_E32s_v5": {
+          "windows_payg": 37.664984,
+          "linux_payg": 22.59899,
+          "linux_1yr": 13.943503047945205,
+          "linux_3yr": 8.92645913242009,
+          "windows_1yr": 29.009497047945203,
+          "windows_3yr": 23.99245313242009
+        },
+        "Standard_E8s_v5": {
+          "linux_payg": 5.649748,
+          "windows_payg": 9.416246,
+          "linux_1yr": 3.4864599543379,
+          "linux_3yr": 2.2316147831050226,
+          "windows_1yr": 7.2529579543379,
+          "windows_3yr": 5.998112783105022
+        },
+        "Standard_E96s_v5": {
+          "windows_payg": 112.994952,
+          "linux_payg": 67.796971,
+          "linux_1yr": 41.83050914383562,
+          "linux_3yr": 26.779766858828005,
+          "windows_1yr": 87.02849014383563,
+          "windows_3yr": 71.977747858828
+        },
+        "Standard_E16s_v5": {
+          "windows_payg": 18.832492,
+          "linux_payg": 11.299495,
+          "linux_1yr": 6.9717515239726024,
+          "linux_3yr": 4.463229566210045,
+          "windows_1yr": 14.504748523972602,
+          "windows_3yr": 11.996226566210044
+        },
+        "Standard_E2s_v5": {
+          "windows_payg": 2.354061,
+          "linux_payg": 1.412437,
+          "linux_1yr": 0.871614988584475,
+          "linux_3yr": 0.5580984265601218,
+          "windows_1yr": 1.8132389885844753,
+          "windows_3yr": 1.4997224265601221
+        },
+        "Standard_E48s_v5": {
+          "linux_payg": 33.898486,
+          "windows_payg": 56.497476,
+          "linux_1yr": 20.91525457191781,
+          "linux_3yr": 13.390078160197868,
+          "windows_1yr": 43.514244571917814,
+          "windows_3yr": 35.98906816019787
+        },
+        "Standard_E4s_v5": {
+          "linux_payg": 2.824874,
+          "windows_payg": 4.708123,
+          "linux_1yr": 1.74322997716895,
+          "linux_3yr": 1.1158073915525113,
+          "windows_1yr": 3.62647897716895,
+          "windows_3yr": 2.999056391552511
+        },
+        "Standard_E64s_v5": {
+          "windows_payg": 75.329968,
+          "linux_payg": 45.197981,
+          "linux_1yr": 27.88700609589041,
+          "linux_3yr": 17.853307726407916,
+          "windows_1yr": 58.01899309589041,
+          "windows_3yr": 47.985294726407915
+        }
+      },
+      "disk_prices": {
+        "premium-ssd": {
+          "Burst Enablement": 301.84186,
+          "P15": 22.414759,
+          "P6": 5.772568,
+          "P30": 80.693134,
+          "Confidential Compute Encryption": 0.000307,
+          "P20": 40.346567,
+          "P60": 625.37179,
+          "P40": 161.386268,
+          "P2": 0.736924,
+          "P3": 1.473847,
+          "P4": 3.193336,
+          "P10": 11.176675,
+          "P50": 312.680777,
+          "Snapshots": 0.511752,
+          "Burst Transactions": 0.06141,
+          "P70": 1344.88557,
+          "P80": 2689.77114,
+          "P1": 0.368462
+        },
+        "standard-ssd": {
+          "Snapshots": 1.351027,
+          "E50": 0.02047,
+          "E15": 0.02047,
+          "E60": 0.02047,
+          "E6": 0.02047,
+          "E40": 0.02047,
+          "E4": 0.02047,
+          "E80": 0.02047,
+          "E30": 0.02047,
+          "E20": 0.02047,
+          "E70": 0.02047,
+          "E3": 1.473847,
+          "E10": 0.02047,
+          "E1": 0.368462,
+          "E2": 0.736924,
+          "Disk Transactions": 0.024564,
+          "Confidential Compute Encryption": 0.000256
+        },
+        "standard-hdd": {
+          "S6": 0.005118,
+          "S70": 0.005118,
+          "S60": 0.005118,
+          "S20": 0.005118,
+          "Standard HDD Managed Disks - Confidential Compute Encryption": 0.000113,
+          "S10": 0.005118,
+          "S80": 0.005118,
+          "S50": 0.005118,
+          "S40": 0.005118,
+          "Snapshots": 0.562928,
+          "S30": 0.005118,
+          "S4": 0.005118,
+          "S15": 0.005118,
+          "Disk Transactions": 0.006141
+        }
+      }
+    },
+    "USD": {
+      "vm_prices": {
+        "Standard_D64s_v5": {
+          "windows_payg": 6.368,
+          "linux_payg": 3.424,
+          "linux_1yr": 2.1125570776255707,
+          "linux_3yr": 1.3524733637747337,
+          "windows_1yr": 5.0565570776255715,
+          "windows_3yr": 4.296473363774734
+        },
+        "Standard_D16s_v5": {
+          "windows_payg": 1.592,
+          "linux_payg": 0.856,
+          "linux_1yr": 0.5281963470319635,
+          "linux_3yr": 0.33812785388127853,
+          "windows_1yr": 1.2641963470319637,
+          "windows_3yr": 1.0741278538812786
+        },
+        "Standard_D2s_v5": {
+          "linux_payg": 0.107,
+          "windows_payg": 0.199,
+          "linux_1yr": 0.06598173515981735,
+          "linux_3yr": 0.042275494672754946,
+          "windows_1yr": 0.15798173515981737,
+          "windows_3yr": 0.13427549467275496
+        },
+        "Standard_D8s_v5": {
+          "windows_payg": 0.796,
+          "linux_payg": 0.428,
+          "linux_1yr": 0.26404109589041097,
+          "linux_3yr": 0.16906392694063926,
+          "windows_1yr": 0.632041095890411,
+          "windows_3yr": 0.5370639269406393
+        },
+        "Standard_D32s_v5": {
+          "windows_payg": 3.184,
+          "linux_payg": 1.712,
+          "linux_1yr": 1.0562785388127853,
+          "linux_3yr": 0.6762557077625571,
+          "windows_1yr": 2.5282785388127857,
+          "windows_3yr": 2.1482557077625573
+        },
+        "Standard_D4s_v5": {
+          "linux_payg": 0.214,
+          "windows_payg": 0.398,
+          "linux_1yr": 0.13207762557077626,
+          "linux_3yr": 0.08451293759512937,
+          "windows_1yr": 0.3160776255707763,
+          "windows_3yr": 0.2685129375951294
+        },
+        "Standard_D96s_v5": {
+          "windows_payg": 9.552,
+          "linux_payg": 5.136,
+          "linux_1yr": 3.1689497716894977,
+          "linux_3yr": 2.0287290715372905,
+          "windows_1yr": 7.584949771689497,
+          "windows_3yr": 6.4447290715372905
+        },
+        "Standard_D48s_v5": {
+          "linux_payg": 2.568,
+          "windows_payg": 4.776,
+          "linux_1yr": 1.5844748858447488,
+          "linux_3yr": 1.014345509893455,
+          "windows_1yr": 3.7924748858447486,
+          "windows_3yr": 3.222345509893455
+        },
+        "Standard_E20s_v5": {
+          "linux_payg": 1.38,
+          "windows_payg": 2.3,
+          "linux_1yr": 0.8514840182648402,
+          "linux_3yr": 0.5450913242009132,
+          "windows_1yr": 1.7714840182648401,
+          "windows_3yr": 1.4650913242009131
+        },
+        "Standard_E32s_v5": {
+          "windows_payg": 3.68,
+          "linux_payg": 2.208,
+          "linux_1yr": 1.3623287671232878,
+          "linux_3yr": 0.8721461187214612,
+          "windows_1yr": 2.8343287671232877,
+          "windows_3yr": 2.3441461187214614
+        },
+        "Standard_E8s_v5": {
+          "linux_payg": 0.552,
+          "windows_payg": 0.92,
+          "linux_1yr": 0.3406392694063927,
+          "linux_3yr": 0.2180365296803653,
+          "windows_1yr": 0.7086392694063928,
+          "windows_3yr": 0.5860365296803653
+        },
+        "Standard_E96s_v5": {
+          "windows_payg": 11.04,
+          "linux_payg": 6.624,
+          "linux_1yr": 4.086986301369863,
+          "linux_3yr": 2.616476407914764,
+          "windows_1yr": 8.502986301369862,
+          "windows_3yr": 7.032476407914764
+        },
+        "Standard_E16s_v5": {
+          "windows_payg": 1.84,
+          "linux_payg": 1.104,
+          "linux_1yr": 0.6811643835616439,
+          "linux_3yr": 0.4360730593607306,
+          "windows_1yr": 1.4171643835616439,
+          "windows_3yr": 1.1720730593607307
+        },
+        "Standard_E2s_v5": {
+          "windows_payg": 0.23,
+          "linux_payg": 0.138,
+          "linux_1yr": 0.08515981735159818,
+          "linux_3yr": 0.054528158295281584,
+          "windows_1yr": 0.1771598173515982,
+          "windows_3yr": 0.1465281582952816
+        },
+        "Standard_E48s_v5": {
+          "linux_payg": 3.312,
+          "windows_payg": 5.52,
+          "linux_1yr": 2.0434931506849314,
+          "linux_3yr": 1.3082572298325723,
+          "windows_1yr": 4.251493150684931,
+          "windows_3yr": 3.516257229832572
+        },
+        "Standard_E4s_v5": {
+          "linux_payg": 0.276,
+          "windows_payg": 0.46,
+          "linux_1yr": 0.17031963470319636,
+          "linux_3yr": 0.10901826484018265,
+          "windows_1yr": 0.3543196347031964,
+          "windows_3yr": 0.2930182648401827
+        },
+        "Standard_E64s_v5": {
+          "windows_payg": 7.36,
+          "linux_payg": 4.416,
+          "linux_1yr": 2.7246575342465755,
+          "linux_3yr": 1.7443302891933028,
+          "windows_1yr": 5.6686575342465755,
+          "windows_3yr": 4.688330289193303
+        }
+      },
+      "disk_prices": {
+        "premium-ssd": {
+          "Burst Enablement": 29.491,
+          "P15": 2.19,
+          "P6": 0.564,
+          "P30": 7.884,
+          "Confidential Compute Encryption": 3e-05,
+          "P20": 3.942,
+          "P60": 61.101,
+          "P40": 15.768,
+          "P2": 0.072,
+          "P3": 0.144,
+          "P4": 0.312,
+          "P10": 1.092,
+          "P50": 30.55,
+          "Snapshots": 0.05,
+          "Burst Transactions": 0.006,
+          "P70": 131.4,
+          "P80": 262.8,
+          "P1": 0.036
+        },
+        "standard-ssd": {
+          "Snapshots": 0.132,
+          "E50": 0.002,
+          "E15": 0.002,
+          "E60": 0.002,
+          "E6": 0.002,
+          "E40": 0.002,
+          "E4": 0.002,
+          "E80": 0.002,
+          "E30": 0.002,
+          "E20": 0.002,
+          "E70": 0.002,
+          "E3": 0.144,
+          "E10": 0.002,
+          "E1": 0.036,
+          "E2": 0.072,
+          "Disk Transactions": 0.0024,
+          "Confidential Compute Encryption": 2.5e-05
+        },
+        "standard-hdd": {
+          "S6": 0.0005,
+          "S70": 0.0005,
+          "S60": 0.0005,
+          "S20": 0.0005,
+          "Standard HDD Managed Disks - Confidential Compute Encryption": 1.1e-05,
+          "S10": 0.0005,
+          "S80": 0.0005,
+          "S50": 0.0005,
+          "S40": 0.0005,
+          "Snapshots": 0.055,
+          "S30": 0.0005,
+          "S4": 0.0005,
+          "S15": 0.0005,
+          "Disk Transactions": 0.0006
+        }
+      }
+    },
+    "NOK": {
+      "vm_prices": {
+        "Standard_D64s_v5": {
+          "windows_payg": 62.469762,
+          "linux_payg": 33.589269,
+          "linux_1yr": 20.72407930365297,
+          "linux_3yr": 13.267696074961947,
+          "windows_1yr": 49.60457230365297,
+          "windows_3yr": 42.14818907496195
+        },
+        "Standard_D16s_v5": {
+          "windows_payg": 15.61744,
+          "linux_payg": 8.397317,
+          "linux_1yr": 5.181579754566211,
+          "linux_3yr": 3.3170173401826486,
+          "windows_1yr": 12.401702754566212,
+          "windows_3yr": 10.53714034018265
+        },
+        "Standard_D2s_v5": {
+          "linux_payg": 1.049665,
+          "windows_payg": 1.95218,
+          "linux_1yr": 0.6472775228310502,
+          "linux_3yr": 0.4147204889649924,
+          "windows_1yr": 1.54979252283105,
+          "windows_3yr": 1.3172354889649924
+        },
+        "Standard_D8s_v5": {
+          "windows_payg": 7.80872,
+          "linux_payg": 4.198659,
+          "linux_1yr": 2.590229948630137,
+          "linux_3yr": 1.6585086700913243,
+          "windows_1yr": 6.200290948630137,
+          "windows_3yr": 5.268569670091324
+        },
+        "Standard_D32s_v5": {
+          "windows_payg": 31.234881,
+          "linux_payg": 16.794634,
+          "linux_1yr": 10.362039651826485,
+          "linux_3yr": 6.634034680365297,
+          "windows_1yr": 24.80228665182649,
+          "windows_3yr": 21.0742816803653
+        },
+        "Standard_D4s_v5": {
+          "linux_payg": 2.099329,
+          "windows_payg": 3.90436,
+          "linux_1yr": 1.2956749029680366,
+          "linux_3yr": 0.8290676921613394,
+          "windows_1yr": 3.100705902968037,
+          "windows_3yr": 2.6340986921613396
+        },
+        "Standard_D96s_v5": {
+          "windows_payg": 93.704642,
+          "linux_payg": 50.383903,
+          "linux_1yr": 31.087238812785387,
+          "linux_3yr": 19.901730755327243,
+          "windows_1yr": 74.40797781278539,
+          "windows_3yr": 63.22246975532725
+        },
+        "Standard_D48s_v5": {
+          "linux_payg": 25.191952,
+          "windows_payg": 46.852321,
+          "linux_1yr": 15.543619406392693,
+          "linux_3yr": 9.9506787347793,
+          "windows_1yr": 37.203988406392696,
+          "windows_3yr": 31.611047734779305
+        },
+        "Standard_E20s_v5": {
+          "linux_payg": 13.537731,
+          "windows_payg": 22.562885,
+          "linux_1yr": 8.35301564497717,
+          "linux_3yr": 5.347318635844749,
+          "windows_1yr": 17.37816964497717,
+          "windows_3yr": 14.37247263584475
+        },
+        "Standard_E32s_v5": {
+          "windows_payg": 36.100616,
+          "linux_payg": 21.66037,
+          "linux_1yr": 13.364377089041096,
+          "linux_3yr": 8.555709817351598,
+          "windows_1yr": 27.804623089041097,
+          "windows_3yr": 22.9959558173516
+        },
+        "Standard_E8s_v5": {
+          "linux_payg": 5.415092,
+          "windows_payg": 9.025154,
+          "linux_1yr": 3.341654200913242,
+          "linux_3yr": 2.1389274543378995,
+          "windows_1yr": 6.951716200913243,
+          "windows_3yr": 5.7489894543379005
+        },
+        "Standard_E96s_v5": {
+          "windows_payg": 108.301848,
+          "linux_payg": 64.981109,
+          "linux_1yr": 40.09313126712329,
+          "linux_3yr": 25.66750273782344,
+          "windows_1yr": 83.41387026712329,
+          "windows_3yr": 68.98824173782344
+        },
+        "Standard_E16s_v5": {
+          "windows_payg": 18.050308,
+          "linux_payg": 10.830185,
+          "linux_1yr": 6.682188544520548,
+          "linux_3yr": 4.277854908675799,
+          "windows_1yr": 13.902311544520549,
+          "windows_3yr": 11.4979779086758
+        },
+        "Standard_E2s_v5": {
+          "windows_payg": 2.256289,
+          "linux_payg": 1.353773,
+          "linux_1yr": 0.8354135502283105,
+          "linux_3yr": 0.5349185064687976,
+          "windows_1yr": 1.7379295502283107,
+          "windows_3yr": 1.437434506468798
+        },
+        "Standard_E48s_v5": {
+          "linux_payg": 32.490554,
+          "windows_payg": 54.150924,
+          "linux_1yr": 20.046565633561645,
+          "linux_3yr": 12.833938011796041,
+          "windows_1yr": 41.70693563356164,
+          "windows_3yr": 34.49430801179604
+        },
+        "Standard_E4s_v5": {
+          "linux_payg": 2.707546,
+          "windows_payg": 4.512577,
+          "linux_1yr": 1.670827100456621,
+          "linux_3yr": 1.0694637271689498,
+          "windows_1yr": 3.4758581004566214,
+          "windows_3yr": 2.8744947271689503
+        },
+        "Standard_E64s_v5": {
+          "windows_payg": 72.201232,
+          "linux_payg": 43.320739,
+          "linux_1yr": 26.72875417808219,
+          "linux_3yr": 17.111792920471842,
+          "windows_1yr": 55.60924717808219,
+          "windows_3yr": 45.99228592047184
+        }
+      },
+      "disk_prices": {
+        "premium-ssd": {
+          "Burst Enablement": 289.305235,
+          "P15": 21.483791,
+          "P6": 5.532812,
+          "P30": 77.341646,
+          "Confidential Compute Encryption": 0.000294,
+          "P20": 38.670823,
+          "P60": 599.397755,
+          "P40": 154.683292,
+          "P2": 0.706316,
+          "P3": 1.412633,
+          "P4": 3.060704,
+          "P10": 10.712465,
+          "P50": 299.693973,
+          "Snapshots": 0.490498,
+          "Burst Transactions": 0.05886,
+          "P70": 1289.02743,
+          "P80": 2578.05486,
+          "P1": 0.353158
+        },
+        "standard-ssd": {
+          "Snapshots": 1.294913,
+          "E50": 0.01962,
+          "E15": 0.01962,
+          "E60": 0.01962,
+          "E6": 0.01962,
+          "E40": 0.01962,
+          "E4": 0.01962,
+          "E80": 0.01962,
+          "E30": 0.01962,
+          "E20": 0.01962,
+          "E70": 0.01962,
+          "E3": 1.412633,
+          "E10": 0.01962,
+          "E1": 0.353158,
+          "E2": 0.706316,
+          "Disk Transactions": 0.023544,
+          "Confidential Compute Encryption": 0.000245
+        },
+        "standard-hdd": {
+          "S6": 0.004905,
+          "S70": 0.004905,
+          "S60": 0.004905,
+          "S20": 0.004905,
+          "Standard HDD Managed Disks - Confidential Compute Encryption": 0.000108,
+          "S10": 0.004905,
+          "S80": 0.004905,
+          "S50": 0.004905,
+          "S40": 0.004905,
+          "Snapshots": 0.539547,
+          "S30": 0.004905,
+          "S4": 0.004905,
+          "S15": 0.004905,
+          "Disk Transactions": 0.005886
+        }
+      }
+    },
+    "GBP": {
+      "vm_prices": {
+        "Standard_D64s_v5": {
+          "windows_payg": 4.855694,
+          "linux_payg": 2.610851,
+          "linux_1yr": 1.6108559820776256,
+          "linux_3yr": 1.0312809209284628,
+          "windows_1yr": 3.8556989820776257,
+          "windows_3yr": 3.2761239209284625
+        },
+        "Standard_D16s_v5": {
+          "windows_payg": 1.213924,
+          "linux_payg": 0.652713,
+          "linux_1yr": 0.4027575180365297,
+          "linux_3yr": 0.2578274839802131,
+          "windows_1yr": 0.9639685180365297,
+          "windows_3yr": 0.8190384839802132
+        },
+        "Standard_D2s_v5": {
+          "linux_payg": 0.081589,
+          "windows_payg": 0.15174,
+          "linux_1yr": 0.05031204783105023,
+          "linux_3yr": 0.03223568926940639,
+          "windows_1yr": 0.12046304783105025,
+          "windows_3yr": 0.10238668926940642
+        },
+        "Standard_D8s_v5": {
+          "windows_payg": 0.606962,
+          "linux_payg": 0.326356,
+          "linux_1yr": 0.20133523652968036,
+          "linux_3yr": 0.12891374200913241,
+          "windows_1yr": 0.48194123652968035,
+          "windows_3yr": 0.40951974200913244
+        },
+        "Standard_D32s_v5": {
+          "windows_payg": 2.427847,
+          "linux_payg": 1.305425,
+          "linux_1yr": 0.8054279909817351,
+          "linux_3yr": 0.515654967998478,
+          "windows_1yr": 1.927849990981735,
+          "windows_3yr": 1.6380769679984777
+        },
+        "Standard_D4s_v5": {
+          "linux_payg": 0.163178,
+          "windows_payg": 0.303481,
+          "linux_1yr": 0.10071114075342466,
+          "linux_3yr": 0.06444236347031963,
+          "windows_1yr": 0.24101414075342467,
+          "windows_3yr": 0.20474536347031963
+        },
+        "Standard_D96s_v5": {
+          "windows_payg": 7.283541,
+          "linux_payg": 3.916276,
+          "linux_1yr": 2.416371018150685,
+          "linux_3yr": 1.5469358889269407,
+          "windows_1yr": 5.783636018150684,
+          "windows_3yr": 4.91420088892694
+        },
+        "Standard_D48s_v5": {
+          "linux_payg": 1.958138,
+          "windows_payg": 3.641771,
+          "linux_1yr": 1.208185509018265,
+          "linux_3yr": 0.7734534369482496,
+          "windows_1yr": 2.8918185090182646,
+          "windows_3yr": 2.4570864369482495
+        },
+        "Standard_E20s_v5": {
+          "linux_payg": 1.05227,
+          "windows_payg": 1.753784,
+          "linux_1yr": 0.6492691434931507,
+          "linux_3yr": 0.41564018774733635,
+          "windows_1yr": 1.3507831434931505,
+          "windows_3yr": 1.1171541877473363
+        },
+        "Standard_E32s_v5": {
+          "windows_payg": 2.806054,
+          "linux_payg": 1.683633,
+          "linux_1yr": 1.0387958116438356,
+          "linux_3yr": 0.6650243003805175,
+          "windows_1yr": 2.1612168116438357,
+          "windows_3yr": 1.7874453003805177
+        },
+        "Standard_E8s_v5": {
+          "linux_payg": 0.420908,
+          "windows_payg": 0.701514,
+          "linux_1yr": 0.25974247545662105,
+          "linux_3yr": 0.1662560750761035,
+          "windows_1yr": 0.540348475456621,
+          "windows_3yr": 0.4468620750761034
+        },
+        "Standard_E96s_v5": {
+          "windows_payg": 8.418163,
+          "linux_payg": 5.050898,
+          "linux_1yr": 3.116387434817352,
+          "linux_3yr": 1.9951019161339423,
+          "windows_1yr": 6.483652434817351,
+          "windows_3yr": 5.362366916133942
+        },
+        "Standard_E16s_v5": {
+          "windows_payg": 1.403027,
+          "linux_payg": 0.841816,
+          "linux_1yr": 0.5193979058219178,
+          "linux_3yr": 0.33251215019025876,
+          "windows_1yr": 1.0806089058219177,
+          "windows_3yr": 0.8937231501902587
+        },
+        "Standard_E2s_v5": {
+          "windows_payg": 0.175378,
+          "linux_payg": 0.105227,
+          "linux_1yr": 0.06493561883561644,
+          "linux_3yr": 0.041578526293759514,
+          "windows_1yr": 0.13508661883561646,
+          "windows_3yr": 0.11172952629375951
+        },
+        "Standard_E48s_v5": {
+          "linux_payg": 2.525449,
+          "windows_payg": 4.209082,
+          "linux_1yr": 1.5581937173515983,
+          "linux_3yr": 0.9975654655631658,
+          "windows_1yr": 3.2418267173515987,
+          "windows_3yr": 2.681198465563166
+        },
+        "Standard_E4s_v5": {
+          "linux_payg": 0.210454,
+          "windows_payg": 0.350757,
+          "linux_1yr": 0.12987123767123288,
+          "linux_3yr": 0.08312803755707764,
+          "windows_1yr": 0.27017423767123283,
+          "windows_3yr": 0.2234310375570776
+        },
+        "Standard_E64s_v5": {
+          "windows_payg": 5.612109,
+          "linux_payg": 3.367265,
+          "linux_1yr": 2.077591623173516,
+          "linux_3yr": 1.3300776157534246,
+          "windows_1yr": 4.322435623173516,
+          "windows_3yr": 3.574921615753425
+        }
+      },
+      "disk_prices": {
+        "premium-ssd": {
+          "Burst Enablement": 22.487323,
+          "P15": 1.669907,
+          "P6": 0.430058,
+          "P30": 6.011666,
+          "Confidential Compute Encryption": 2.3e-05,
+          "P20": 3.005833,
+          "P60": 46.590415,
+          "P40": 12.023333,
+          "P2": 0.054901,
+          "P3": 0.109802,
+          "P4": 0.237905,
+          "P10": 0.832666,
+          "P50": 23.294826,
+          "Snapshots": 0.038126,
+          "Burst Transactions": 0.004575,
+          "P70": 100.194441,
+          "P80": 200.388883,
+          "P1": 0.027451
+        },
+        "standard-ssd": {
+          "Snapshots": 0.100652,
+          "E50": 0.001525,
+          "E15": 0.001525,
+          "E60": 0.001525,
+          "E6": 0.001525,
+          "E40": 0.001525,
+          "E4": 0.001525,
+          "E80": 0.001525,
+          "E30": 0.001525,
+          "E20": 0.001525,
+          "E70": 0.001525,
+          "E3": 0.109802,
+          "E10": 0.001525,
+          "E1": 0.027451,
+          "E2": 0.054901,
+          "Disk Transactions": 0.00183,
+          "Confidential Compute Encryption": 1.9e-05
+        },
+        "standard-hdd": {
+          "S6": 0.000381,
+          "S70": 0.000381,
+          "S60": 0.000381,
+          "S20": 0.000381,
+          "Standard HDD Managed Disks - Confidential Compute Encryption": 8e-06,
+          "S10": 0.000381,
+          "S80": 0.000381,
+          "S50": 0.000381,
+          "S40": 0.000381,
+          "Snapshots": 0.041938,
+          "S30": 0.000381,
+          "S4": 0.000381,
+          "S15": 0.000381,
+          "Disk Transactions": 0.000458
+        }
+      }
+    },
     "DKK": {
       "vm_prices": {
         "Standard_D64s_v5": {
@@ -393,794 +1181,6 @@
           "S4": 0.000456,
           "S15": 0.000456,
           "Disk Transactions": 0.000547
-        }
-      }
-    },
-    "GBP": {
-      "vm_prices": {
-        "Standard_D64s_v5": {
-          "windows_payg": 4.855694,
-          "linux_payg": 2.610851,
-          "linux_1yr": 1.6108559820776256,
-          "linux_3yr": 1.0312809209284628,
-          "windows_1yr": 3.8556989820776257,
-          "windows_3yr": 3.2761239209284625
-        },
-        "Standard_D16s_v5": {
-          "windows_payg": 1.213924,
-          "linux_payg": 0.652713,
-          "linux_1yr": 0.4027575180365297,
-          "linux_3yr": 0.2578274839802131,
-          "windows_1yr": 0.9639685180365297,
-          "windows_3yr": 0.8190384839802132
-        },
-        "Standard_D2s_v5": {
-          "linux_payg": 0.081589,
-          "windows_payg": 0.15174,
-          "linux_1yr": 0.05031204783105023,
-          "linux_3yr": 0.03223568926940639,
-          "windows_1yr": 0.12046304783105025,
-          "windows_3yr": 0.10238668926940642
-        },
-        "Standard_D8s_v5": {
-          "windows_payg": 0.606962,
-          "linux_payg": 0.326356,
-          "linux_1yr": 0.20133523652968036,
-          "linux_3yr": 0.12891374200913241,
-          "windows_1yr": 0.48194123652968035,
-          "windows_3yr": 0.40951974200913244
-        },
-        "Standard_D32s_v5": {
-          "windows_payg": 2.427847,
-          "linux_payg": 1.305425,
-          "linux_1yr": 0.8054279909817351,
-          "linux_3yr": 0.515654967998478,
-          "windows_1yr": 1.927849990981735,
-          "windows_3yr": 1.6380769679984777
-        },
-        "Standard_D4s_v5": {
-          "linux_payg": 0.163178,
-          "windows_payg": 0.303481,
-          "linux_1yr": 0.10071114075342466,
-          "linux_3yr": 0.06444236347031963,
-          "windows_1yr": 0.24101414075342467,
-          "windows_3yr": 0.20474536347031963
-        },
-        "Standard_D96s_v5": {
-          "windows_payg": 7.283541,
-          "linux_payg": 3.916276,
-          "linux_1yr": 2.416371018150685,
-          "linux_3yr": 1.5469358889269407,
-          "windows_1yr": 5.783636018150684,
-          "windows_3yr": 4.91420088892694
-        },
-        "Standard_D48s_v5": {
-          "linux_payg": 1.958138,
-          "windows_payg": 3.641771,
-          "linux_1yr": 1.208185509018265,
-          "linux_3yr": 0.7734534369482496,
-          "windows_1yr": 2.8918185090182646,
-          "windows_3yr": 2.4570864369482495
-        },
-        "Standard_E20s_v5": {
-          "linux_payg": 1.05227,
-          "windows_payg": 1.753784,
-          "linux_1yr": 0.6492691434931507,
-          "linux_3yr": 0.41564018774733635,
-          "windows_1yr": 1.3507831434931505,
-          "windows_3yr": 1.1171541877473363
-        },
-        "Standard_E32s_v5": {
-          "windows_payg": 2.806054,
-          "linux_payg": 1.683633,
-          "linux_1yr": 1.0387958116438356,
-          "linux_3yr": 0.6650243003805175,
-          "windows_1yr": 2.1612168116438357,
-          "windows_3yr": 1.7874453003805177
-        },
-        "Standard_E8s_v5": {
-          "linux_payg": 0.420908,
-          "windows_payg": 0.701514,
-          "linux_1yr": 0.25974247545662105,
-          "linux_3yr": 0.1662560750761035,
-          "windows_1yr": 0.540348475456621,
-          "windows_3yr": 0.4468620750761034
-        },
-        "Standard_E96s_v5": {
-          "windows_payg": 8.418163,
-          "linux_payg": 5.050898,
-          "linux_1yr": 3.116387434817352,
-          "linux_3yr": 1.9951019161339423,
-          "windows_1yr": 6.483652434817351,
-          "windows_3yr": 5.362366916133942
-        },
-        "Standard_E16s_v5": {
-          "windows_payg": 1.403027,
-          "linux_payg": 0.841816,
-          "linux_1yr": 0.5193979058219178,
-          "linux_3yr": 0.33251215019025876,
-          "windows_1yr": 1.0806089058219177,
-          "windows_3yr": 0.8937231501902587
-        },
-        "Standard_E2s_v5": {
-          "windows_payg": 0.175378,
-          "linux_payg": 0.105227,
-          "linux_1yr": 0.06493561883561644,
-          "linux_3yr": 0.041578526293759514,
-          "windows_1yr": 0.13508661883561646,
-          "windows_3yr": 0.11172952629375951
-        },
-        "Standard_E48s_v5": {
-          "linux_payg": 2.525449,
-          "windows_payg": 4.209082,
-          "linux_1yr": 1.5581937173515983,
-          "linux_3yr": 0.9975654655631658,
-          "windows_1yr": 3.2418267173515987,
-          "windows_3yr": 2.681198465563166
-        },
-        "Standard_E4s_v5": {
-          "linux_payg": 0.210454,
-          "windows_payg": 0.350757,
-          "linux_1yr": 0.12987123767123288,
-          "linux_3yr": 0.08312803755707764,
-          "windows_1yr": 0.27017423767123283,
-          "windows_3yr": 0.2234310375570776
-        },
-        "Standard_E64s_v5": {
-          "windows_payg": 5.612109,
-          "linux_payg": 3.367265,
-          "linux_1yr": 2.077591623173516,
-          "linux_3yr": 1.3300776157534246,
-          "windows_1yr": 4.322435623173516,
-          "windows_3yr": 3.574921615753425
-        }
-      },
-      "disk_prices": {
-        "premium-ssd": {
-          "Burst Enablement": 22.487323,
-          "P15": 1.669907,
-          "P6": 0.430058,
-          "P30": 6.011666,
-          "Confidential Compute Encryption": 2.3e-05,
-          "P20": 3.005833,
-          "P60": 46.590415,
-          "P40": 12.023333,
-          "P2": 0.054901,
-          "P3": 0.109802,
-          "P4": 0.237905,
-          "P10": 0.832666,
-          "P50": 23.294826,
-          "Snapshots": 0.038126,
-          "Burst Transactions": 0.004575,
-          "P70": 100.194441,
-          "P80": 200.388883,
-          "P1": 0.027451
-        },
-        "standard-ssd": {
-          "Snapshots": 0.100652,
-          "E50": 0.001525,
-          "E15": 0.001525,
-          "E60": 0.001525,
-          "E6": 0.001525,
-          "E40": 0.001525,
-          "E4": 0.001525,
-          "E80": 0.001525,
-          "E30": 0.001525,
-          "E20": 0.001525,
-          "E70": 0.001525,
-          "E3": 0.109802,
-          "E10": 0.001525,
-          "E1": 0.027451,
-          "E2": 0.054901,
-          "Disk Transactions": 0.00183,
-          "Confidential Compute Encryption": 1.9e-05
-        },
-        "standard-hdd": {
-          "S6": 0.000381,
-          "S70": 0.000381,
-          "S60": 0.000381,
-          "S20": 0.000381,
-          "Standard HDD Managed Disks - Confidential Compute Encryption": 8e-06,
-          "S10": 0.000381,
-          "S80": 0.000381,
-          "S50": 0.000381,
-          "S40": 0.000381,
-          "Snapshots": 0.041938,
-          "S30": 0.000381,
-          "S4": 0.000381,
-          "S15": 0.000381,
-          "Disk Transactions": 0.000458
-        }
-      }
-    },
-    "USD": {
-      "vm_prices": {
-        "Standard_D64s_v5": {
-          "windows_payg": 6.368,
-          "linux_payg": 3.424,
-          "linux_1yr": 2.1125570776255707,
-          "linux_3yr": 1.3524733637747337,
-          "windows_1yr": 5.0565570776255715,
-          "windows_3yr": 4.296473363774734
-        },
-        "Standard_D16s_v5": {
-          "windows_payg": 1.592,
-          "linux_payg": 0.856,
-          "linux_1yr": 0.5281963470319635,
-          "linux_3yr": 0.33812785388127853,
-          "windows_1yr": 1.2641963470319637,
-          "windows_3yr": 1.0741278538812786
-        },
-        "Standard_D2s_v5": {
-          "linux_payg": 0.107,
-          "windows_payg": 0.199,
-          "linux_1yr": 0.06598173515981735,
-          "linux_3yr": 0.042275494672754946,
-          "windows_1yr": 0.15798173515981737,
-          "windows_3yr": 0.13427549467275496
-        },
-        "Standard_D8s_v5": {
-          "windows_payg": 0.796,
-          "linux_payg": 0.428,
-          "linux_1yr": 0.26404109589041097,
-          "linux_3yr": 0.16906392694063926,
-          "windows_1yr": 0.632041095890411,
-          "windows_3yr": 0.5370639269406393
-        },
-        "Standard_D32s_v5": {
-          "windows_payg": 3.184,
-          "linux_payg": 1.712,
-          "linux_1yr": 1.0562785388127853,
-          "linux_3yr": 0.6762557077625571,
-          "windows_1yr": 2.5282785388127857,
-          "windows_3yr": 2.1482557077625573
-        },
-        "Standard_D4s_v5": {
-          "linux_payg": 0.214,
-          "windows_payg": 0.398,
-          "linux_1yr": 0.13207762557077626,
-          "linux_3yr": 0.08451293759512937,
-          "windows_1yr": 0.3160776255707763,
-          "windows_3yr": 0.2685129375951294
-        },
-        "Standard_D96s_v5": {
-          "windows_payg": 9.552,
-          "linux_payg": 5.136,
-          "linux_1yr": 3.1689497716894977,
-          "linux_3yr": 2.0287290715372905,
-          "windows_1yr": 7.584949771689497,
-          "windows_3yr": 6.4447290715372905
-        },
-        "Standard_D48s_v5": {
-          "linux_payg": 2.568,
-          "windows_payg": 4.776,
-          "linux_1yr": 1.5844748858447488,
-          "linux_3yr": 1.014345509893455,
-          "windows_1yr": 3.7924748858447486,
-          "windows_3yr": 3.222345509893455
-        },
-        "Standard_E20s_v5": {
-          "linux_payg": 1.38,
-          "windows_payg": 2.3,
-          "linux_1yr": 0.8514840182648402,
-          "linux_3yr": 0.5450913242009132,
-          "windows_1yr": 1.7714840182648401,
-          "windows_3yr": 1.4650913242009131
-        },
-        "Standard_E32s_v5": {
-          "windows_payg": 3.68,
-          "linux_payg": 2.208,
-          "linux_1yr": 1.3623287671232878,
-          "linux_3yr": 0.8721461187214612,
-          "windows_1yr": 2.8343287671232877,
-          "windows_3yr": 2.3441461187214614
-        },
-        "Standard_E8s_v5": {
-          "linux_payg": 0.552,
-          "windows_payg": 0.92,
-          "linux_1yr": 0.3406392694063927,
-          "linux_3yr": 0.2180365296803653,
-          "windows_1yr": 0.7086392694063928,
-          "windows_3yr": 0.5860365296803653
-        },
-        "Standard_E96s_v5": {
-          "windows_payg": 11.04,
-          "linux_payg": 6.624,
-          "linux_1yr": 4.086986301369863,
-          "linux_3yr": 2.616476407914764,
-          "windows_1yr": 8.502986301369862,
-          "windows_3yr": 7.032476407914764
-        },
-        "Standard_E16s_v5": {
-          "windows_payg": 1.84,
-          "linux_payg": 1.104,
-          "linux_1yr": 0.6811643835616439,
-          "linux_3yr": 0.4360730593607306,
-          "windows_1yr": 1.4171643835616439,
-          "windows_3yr": 1.1720730593607307
-        },
-        "Standard_E2s_v5": {
-          "windows_payg": 0.23,
-          "linux_payg": 0.138,
-          "linux_1yr": 0.08515981735159818,
-          "linux_3yr": 0.054528158295281584,
-          "windows_1yr": 0.1771598173515982,
-          "windows_3yr": 0.1465281582952816
-        },
-        "Standard_E48s_v5": {
-          "linux_payg": 3.312,
-          "windows_payg": 5.52,
-          "linux_1yr": 2.0434931506849314,
-          "linux_3yr": 1.3082572298325723,
-          "windows_1yr": 4.251493150684931,
-          "windows_3yr": 3.516257229832572
-        },
-        "Standard_E4s_v5": {
-          "linux_payg": 0.276,
-          "windows_payg": 0.46,
-          "linux_1yr": 0.17031963470319636,
-          "linux_3yr": 0.10901826484018265,
-          "windows_1yr": 0.3543196347031964,
-          "windows_3yr": 0.2930182648401827
-        },
-        "Standard_E64s_v5": {
-          "windows_payg": 7.36,
-          "linux_payg": 4.416,
-          "linux_1yr": 2.7246575342465755,
-          "linux_3yr": 1.7443302891933028,
-          "windows_1yr": 5.6686575342465755,
-          "windows_3yr": 4.688330289193303
-        }
-      },
-      "disk_prices": {
-        "premium-ssd": {
-          "Burst Enablement": 29.491,
-          "P15": 2.19,
-          "P6": 0.564,
-          "P30": 7.884,
-          "Confidential Compute Encryption": 3e-05,
-          "P20": 3.942,
-          "P60": 61.101,
-          "P40": 15.768,
-          "P2": 0.072,
-          "P3": 0.144,
-          "P4": 0.312,
-          "P10": 1.092,
-          "P50": 30.55,
-          "Snapshots": 0.05,
-          "Burst Transactions": 0.006,
-          "P70": 131.4,
-          "P80": 262.8,
-          "P1": 0.036
-        },
-        "standard-ssd": {
-          "Snapshots": 0.132,
-          "E50": 0.002,
-          "E15": 0.002,
-          "E60": 0.002,
-          "E6": 0.002,
-          "E40": 0.002,
-          "E4": 0.002,
-          "E80": 0.002,
-          "E30": 0.002,
-          "E20": 0.002,
-          "E70": 0.002,
-          "E3": 0.144,
-          "E10": 0.002,
-          "E1": 0.036,
-          "E2": 0.072,
-          "Disk Transactions": 0.0024,
-          "Confidential Compute Encryption": 2.5e-05
-        },
-        "standard-hdd": {
-          "S6": 0.0005,
-          "S70": 0.0005,
-          "S60": 0.0005,
-          "S20": 0.0005,
-          "Standard HDD Managed Disks - Confidential Compute Encryption": 1.1e-05,
-          "S10": 0.0005,
-          "S80": 0.0005,
-          "S50": 0.0005,
-          "S40": 0.0005,
-          "Snapshots": 0.055,
-          "S30": 0.0005,
-          "S4": 0.0005,
-          "S15": 0.0005,
-          "Disk Transactions": 0.0006
-        }
-      }
-    },
-    "SEK": {
-      "vm_prices": {
-        "Standard_D64s_v5": {
-          "windows_payg": 65.176798,
-          "linux_payg": 35.044811,
-          "linux_1yr": 21.622127317351598,
-          "linux_3yr": 13.842632501902589,
-          "windows_1yr": 51.7541143173516,
-          "windows_3yr": 43.974619501902595
-        },
-        "Standard_D16s_v5": {
-          "windows_payg": 16.2942,
-          "linux_payg": 8.761203,
-          "linux_1yr": 5.406116021689498,
-          "linux_3yr": 3.4607554908675797,
-          "windows_1yr": 12.939113021689497,
-          "windows_3yr": 10.99375249086758
-        },
-        "Standard_D2s_v5": {
-          "linux_payg": 1.09515,
-          "windows_payg": 2.036775,
-          "linux_1yr": 0.6753263584474886,
-          "linux_3yr": 0.4326918017503805,
-          "windows_1yr": 1.6169513584474884,
-          "windows_3yr": 1.3743168017503804
-        },
-        "Standard_D8s_v5": {
-          "windows_payg": 8.1471,
-          "linux_payg": 4.380601,
-          "linux_1yr": 2.7024738184931505,
-          "linux_3yr": 1.7303777454337899,
-          "windows_1yr": 6.46897281849315,
-          "windows_3yr": 5.49687674543379
-        },
-        "Standard_D32s_v5": {
-          "windows_payg": 32.588399,
-          "linux_payg": 17.522406,
-          "linux_1yr": 10.811063658675799,
-          "linux_3yr": 6.921510981735159,
-          "windows_1yr": 25.8770566586758,
-          "windows_3yr": 21.987503981735163
-        },
-        "Standard_D4s_v5": {
-          "linux_payg": 2.190301,
-          "windows_payg": 4.07355,
-          "linux_1yr": 1.3518211015981734,
-          "linux_3yr": 0.8649941419330289,
-          "windows_1yr": 3.2350701015981738,
-          "windows_3yr": 2.7482431419330293
-        },
-        "Standard_D96s_v5": {
-          "windows_payg": 97.765198,
-          "linux_payg": 52.567217,
-          "linux_1yr": 32.434359360730596,
-          "linux_3yr": 20.764143483637746,
-          "windows_1yr": 77.6323403607306,
-          "windows_3yr": 65.96212448363775
-        },
-        "Standard_D48s_v5": {
-          "linux_payg": 26.283608,
-          "windows_payg": 48.882599,
-          "linux_1yr": 16.217179680365298,
-          "linux_3yr": 10.381877011035009,
-          "windows_1yr": 38.816170680365296,
-          "windows_3yr": 32.98086801103501
-        },
-        "Standard_E20s_v5": {
-          "linux_payg": 14.124369,
-          "windows_payg": 23.540615,
-          "linux_1yr": 8.714981501141551,
-          "linux_3yr": 5.579036957762557,
-          "windows_1yr": 18.131227501141552,
-          "windows_3yr": 14.995282957762555
-        },
-        "Standard_E32s_v5": {
-          "windows_payg": 37.664984,
-          "linux_payg": 22.59899,
-          "linux_1yr": 13.943503047945205,
-          "linux_3yr": 8.92645913242009,
-          "windows_1yr": 29.009497047945203,
-          "windows_3yr": 23.99245313242009
-        },
-        "Standard_E8s_v5": {
-          "linux_payg": 5.649748,
-          "windows_payg": 9.416246,
-          "linux_1yr": 3.4864599543379,
-          "linux_3yr": 2.2316147831050226,
-          "windows_1yr": 7.2529579543379,
-          "windows_3yr": 5.998112783105022
-        },
-        "Standard_E96s_v5": {
-          "windows_payg": 112.994952,
-          "linux_payg": 67.796971,
-          "linux_1yr": 41.83050914383562,
-          "linux_3yr": 26.779766858828005,
-          "windows_1yr": 87.02849014383563,
-          "windows_3yr": 71.977747858828
-        },
-        "Standard_E16s_v5": {
-          "windows_payg": 18.832492,
-          "linux_payg": 11.299495,
-          "linux_1yr": 6.9717515239726024,
-          "linux_3yr": 4.463229566210045,
-          "windows_1yr": 14.504748523972602,
-          "windows_3yr": 11.996226566210044
-        },
-        "Standard_E2s_v5": {
-          "windows_payg": 2.354061,
-          "linux_payg": 1.412437,
-          "linux_1yr": 0.871614988584475,
-          "linux_3yr": 0.5580984265601218,
-          "windows_1yr": 1.8132389885844753,
-          "windows_3yr": 1.4997224265601221
-        },
-        "Standard_E48s_v5": {
-          "linux_payg": 33.898486,
-          "windows_payg": 56.497476,
-          "linux_1yr": 20.91525457191781,
-          "linux_3yr": 13.390078160197868,
-          "windows_1yr": 43.514244571917814,
-          "windows_3yr": 35.98906816019787
-        },
-        "Standard_E4s_v5": {
-          "linux_payg": 2.824874,
-          "windows_payg": 4.708123,
-          "linux_1yr": 1.74322997716895,
-          "linux_3yr": 1.1158073915525113,
-          "windows_1yr": 3.62647897716895,
-          "windows_3yr": 2.999056391552511
-        },
-        "Standard_E64s_v5": {
-          "windows_payg": 75.329968,
-          "linux_payg": 45.197981,
-          "linux_1yr": 27.88700609589041,
-          "linux_3yr": 17.853307726407916,
-          "windows_1yr": 58.01899309589041,
-          "windows_3yr": 47.985294726407915
-        }
-      },
-      "disk_prices": {
-        "premium-ssd": {
-          "Burst Enablement": 301.84186,
-          "P15": 22.414759,
-          "P6": 5.772568,
-          "P30": 80.693134,
-          "Confidential Compute Encryption": 0.000307,
-          "P20": 40.346567,
-          "P60": 625.37179,
-          "P40": 161.386268,
-          "P2": 0.736924,
-          "P3": 1.473847,
-          "P4": 3.193336,
-          "P10": 11.176675,
-          "P50": 312.680777,
-          "Snapshots": 0.511752,
-          "Burst Transactions": 0.06141,
-          "P70": 1344.88557,
-          "P80": 2689.77114,
-          "P1": 0.368462
-        },
-        "standard-ssd": {
-          "Snapshots": 1.351027,
-          "E50": 0.02047,
-          "E15": 0.02047,
-          "E60": 0.02047,
-          "E6": 0.02047,
-          "E40": 0.02047,
-          "E4": 0.02047,
-          "E80": 0.02047,
-          "E30": 0.02047,
-          "E20": 0.02047,
-          "E70": 0.02047,
-          "E3": 1.473847,
-          "E10": 0.02047,
-          "E1": 0.368462,
-          "E2": 0.736924,
-          "Disk Transactions": 0.024564,
-          "Confidential Compute Encryption": 0.000256
-        },
-        "standard-hdd": {
-          "S6": 0.005118,
-          "S70": 0.005118,
-          "S60": 0.005118,
-          "S20": 0.005118,
-          "Standard HDD Managed Disks - Confidential Compute Encryption": 0.000113,
-          "S10": 0.005118,
-          "S80": 0.005118,
-          "S50": 0.005118,
-          "S40": 0.005118,
-          "Snapshots": 0.562928,
-          "S30": 0.005118,
-          "S4": 0.005118,
-          "S15": 0.005118,
-          "Disk Transactions": 0.006141
-        }
-      }
-    },
-    "NOK": {
-      "vm_prices": {
-        "Standard_D64s_v5": {
-          "windows_payg": 62.469762,
-          "linux_payg": 33.589269,
-          "linux_1yr": 20.72407930365297,
-          "linux_3yr": 13.267696074961947,
-          "windows_1yr": 49.60457230365297,
-          "windows_3yr": 42.14818907496195
-        },
-        "Standard_D16s_v5": {
-          "windows_payg": 15.61744,
-          "linux_payg": 8.397317,
-          "linux_1yr": 5.181579754566211,
-          "linux_3yr": 3.3170173401826486,
-          "windows_1yr": 12.401702754566212,
-          "windows_3yr": 10.53714034018265
-        },
-        "Standard_D2s_v5": {
-          "linux_payg": 1.049665,
-          "windows_payg": 1.95218,
-          "linux_1yr": 0.6472775228310502,
-          "linux_3yr": 0.4147204889649924,
-          "windows_1yr": 1.54979252283105,
-          "windows_3yr": 1.3172354889649924
-        },
-        "Standard_D8s_v5": {
-          "windows_payg": 7.80872,
-          "linux_payg": 4.198659,
-          "linux_1yr": 2.590229948630137,
-          "linux_3yr": 1.6585086700913243,
-          "windows_1yr": 6.200290948630137,
-          "windows_3yr": 5.268569670091324
-        },
-        "Standard_D32s_v5": {
-          "windows_payg": 31.234881,
-          "linux_payg": 16.794634,
-          "linux_1yr": 10.362039651826485,
-          "linux_3yr": 6.634034680365297,
-          "windows_1yr": 24.80228665182649,
-          "windows_3yr": 21.0742816803653
-        },
-        "Standard_D4s_v5": {
-          "linux_payg": 2.099329,
-          "windows_payg": 3.90436,
-          "linux_1yr": 1.2956749029680366,
-          "linux_3yr": 0.8290676921613394,
-          "windows_1yr": 3.100705902968037,
-          "windows_3yr": 2.6340986921613396
-        },
-        "Standard_D96s_v5": {
-          "windows_payg": 93.704642,
-          "linux_payg": 50.383903,
-          "linux_1yr": 31.087238812785387,
-          "linux_3yr": 19.901730755327243,
-          "windows_1yr": 74.40797781278539,
-          "windows_3yr": 63.22246975532725
-        },
-        "Standard_D48s_v5": {
-          "linux_payg": 25.191952,
-          "windows_payg": 46.852321,
-          "linux_1yr": 15.543619406392693,
-          "linux_3yr": 9.9506787347793,
-          "windows_1yr": 37.203988406392696,
-          "windows_3yr": 31.611047734779305
-        },
-        "Standard_E20s_v5": {
-          "linux_payg": 13.537731,
-          "windows_payg": 22.562885,
-          "linux_1yr": 8.35301564497717,
-          "linux_3yr": 5.347318635844749,
-          "windows_1yr": 17.37816964497717,
-          "windows_3yr": 14.37247263584475
-        },
-        "Standard_E32s_v5": {
-          "windows_payg": 36.100616,
-          "linux_payg": 21.66037,
-          "linux_1yr": 13.364377089041096,
-          "linux_3yr": 8.555709817351598,
-          "windows_1yr": 27.804623089041097,
-          "windows_3yr": 22.9959558173516
-        },
-        "Standard_E8s_v5": {
-          "linux_payg": 5.415092,
-          "windows_payg": 9.025154,
-          "linux_1yr": 3.341654200913242,
-          "linux_3yr": 2.1389274543378995,
-          "windows_1yr": 6.951716200913243,
-          "windows_3yr": 5.7489894543379005
-        },
-        "Standard_E96s_v5": {
-          "windows_payg": 108.301848,
-          "linux_payg": 64.981109,
-          "linux_1yr": 40.09313126712329,
-          "linux_3yr": 25.66750273782344,
-          "windows_1yr": 83.41387026712329,
-          "windows_3yr": 68.98824173782344
-        },
-        "Standard_E16s_v5": {
-          "windows_payg": 18.050308,
-          "linux_payg": 10.830185,
-          "linux_1yr": 6.682188544520548,
-          "linux_3yr": 4.277854908675799,
-          "windows_1yr": 13.902311544520549,
-          "windows_3yr": 11.4979779086758
-        },
-        "Standard_E2s_v5": {
-          "windows_payg": 2.256289,
-          "linux_payg": 1.353773,
-          "linux_1yr": 0.8354135502283105,
-          "linux_3yr": 0.5349185064687976,
-          "windows_1yr": 1.7379295502283107,
-          "windows_3yr": 1.437434506468798
-        },
-        "Standard_E48s_v5": {
-          "linux_payg": 32.490554,
-          "windows_payg": 54.150924,
-          "linux_1yr": 20.046565633561645,
-          "linux_3yr": 12.833938011796041,
-          "windows_1yr": 41.70693563356164,
-          "windows_3yr": 34.49430801179604
-        },
-        "Standard_E4s_v5": {
-          "linux_payg": 2.707546,
-          "windows_payg": 4.512577,
-          "linux_1yr": 1.670827100456621,
-          "linux_3yr": 1.0694637271689498,
-          "windows_1yr": 3.4758581004566214,
-          "windows_3yr": 2.8744947271689503
-        },
-        "Standard_E64s_v5": {
-          "windows_payg": 72.201232,
-          "linux_payg": 43.320739,
-          "linux_1yr": 26.72875417808219,
-          "linux_3yr": 17.111792920471842,
-          "windows_1yr": 55.60924717808219,
-          "windows_3yr": 45.99228592047184
-        }
-      },
-      "disk_prices": {
-        "premium-ssd": {
-          "Burst Enablement": 289.305235,
-          "P15": 21.483791,
-          "P6": 5.532812,
-          "P30": 77.341646,
-          "Confidential Compute Encryption": 0.000294,
-          "P20": 38.670823,
-          "P60": 599.397755,
-          "P40": 154.683292,
-          "P2": 0.706316,
-          "P3": 1.412633,
-          "P4": 3.060704,
-          "P10": 10.712465,
-          "P50": 299.693973,
-          "Snapshots": 0.490498,
-          "Burst Transactions": 0.05886,
-          "P70": 1289.02743,
-          "P80": 2578.05486,
-          "P1": 0.353158
-        },
-        "standard-ssd": {
-          "Snapshots": 1.294913,
-          "E50": 0.01962,
-          "E15": 0.01962,
-          "E60": 0.01962,
-          "E6": 0.01962,
-          "E40": 0.01962,
-          "E4": 0.01962,
-          "E80": 0.01962,
-          "E30": 0.01962,
-          "E20": 0.01962,
-          "E70": 0.01962,
-          "E3": 1.412633,
-          "E10": 0.01962,
-          "E1": 0.353158,
-          "E2": 0.706316,
-          "Disk Transactions": 0.023544,
-          "Confidential Compute Encryption": 0.000245
-        },
-        "standard-hdd": {
-          "S6": 0.004905,
-          "S70": 0.004905,
-          "S60": 0.004905,
-          "S20": 0.004905,
-          "Standard HDD Managed Disks - Confidential Compute Encryption": 0.000108,
-          "S10": 0.004905,
-          "S80": 0.004905,
-          "S50": 0.004905,
-          "S40": 0.004905,
-          "Snapshots": 0.539547,
-          "S30": 0.004905,
-          "S4": 0.004905,
-          "S15": 0.004905,
-          "Disk Transactions": 0.005886
         }
       }
     }
